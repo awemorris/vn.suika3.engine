@@ -32,4 +32,4 @@ modules:
     sources:
       - type: git
         url: https://github.com/awemorris/suika3.git
-        commit: 444ed5625a9a80aba9db27a3b5f24cfb15dd0137
+        commit: 2258d6d508e3d8c2c03293b64bde309290274fbc
